@@ -1,16 +1,21 @@
+# Welcome to the Wiki!
+
 Welcome to the Grasshopper_ArduinoCommunication wiki! This project allows you to communicate in real-time with Arduino through Grasshopper environment. This documentation will guide you every step of the way to capture point cloud data.
 
-[Setup Guide](https://github.com/LoyWeiWin/Grasshopper_3DScanning/wiki/Detailed-Setup-Guide): Step-by-step instructions for configuring your Arduino and Grasshopper environment.
+## Documentation Overview
+This Wiki is organized into the following sections:
 
-[Using the Workflow](https://github.com/LoyWeiWin/Grasshopper_3DScanning/wiki/User-Manual): Learn how to open port, configure signal, and read signal from sensors.
+1. [**Setup and Installation**](https://github.com/LoyWeiWin/Grasshopper_3DScanning/wiki/01_Setup-and-Installation)  
+   Step-by-step instructions for installing the required software, configuring your UR10, and connecting it to Grasshopper.
 
-[FAQs and Troubleshooting](https://github.com/LoyWeiWin/Grasshopper_3DScanning/wiki/FAQ-and-Troubleshooting): Solutions to common problems and frequently asked questions.
+2. [**Usage Instruction**](https://github.com/LoyWeiWin/Grasshopper_3DScanning/wiki/02_Usage-Instructions)  
+   Tutorials and guides for navigating the Grasshopper environment.
 
-[Contributing Guidelines](https://github.com/LoyWeiWin/Grasshopper_3DScanning/wiki/Home/_edit#): How to get involved and contribute to the project.
+3. [**Script Overview**](https://github.com/LoyWeiWin/Grasshopper_3DScanning/wiki/03_Script-Overview)  
+   Explanation of the different Grasshopper scripts and their specific purposes.
 
-Quick link.
-Grasshopper definition file: [Download](https://github.com/LoyWeiWin/Grasshopper_3DScanning/tree/main/GrasshopperFiles)
+4. [**Common Issues and Solutions**](https://github.com/LoyWeiWin/Grasshopper_3DScanning/wiki/04_Troubleshooting-and-FAQ)  
+   Troubleshooting guide for common errors and FAQs.
 
-
-Have questions?
+## Have questions?
 Check the [FAQ](https://github.com/LoyWeiWin/Grasshopper_3DScanning/wiki/FAQ-and-Troubleshooting) or contact us at [loyweiwin@gmail.com](mailto:loyweiwin@gmail.com).
