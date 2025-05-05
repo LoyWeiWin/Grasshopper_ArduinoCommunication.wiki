@@ -3,7 +3,7 @@
 Welcome to the Grasshopper_ArduinoCommunication wiki! This project allows you to communicate in real-time with Arduino through Grasshopper environment.
 
 ## Documentation Overview
-This Wiki is organized into the following sections:
+This Wiki is organised into the following sections:
 
 1. [**Setup and Installation**](https://github.com/LoyWeiWin/Grasshopper_ArduinoCommunication/wiki/01_Setup-and-Installation)  
    Step-by-step instructions for installing the required software, configuring your UR10, and connecting it to Grasshopper.
@@ -18,4 +18,4 @@ This Wiki is organized into the following sections:
    Troubleshooting guide for common errors and FAQs.
 
 ## Have questions?
-Check the [FAQ](https://github.com/LoyWeiWin/Grasshopper_ArduinoCommunication/wiki/FAQ-and-Troubleshooting) or contact us at [loyweiwin@gmail.com](mailto:loyweiwin@gmail.com).
+Feel free to reach out via [loyweiwin@gmail.com](mailto:loyweiwin@gmail.com).
