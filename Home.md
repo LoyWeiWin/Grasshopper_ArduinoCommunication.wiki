@@ -1,6 +1,6 @@
 # Welcome to the Wiki!
 
-Welcome to the Grasshopper_ArduinoCommunication wiki! This project allows you to communicate in real-time with Arduino through Grasshopper environment. This documentation will guide you every step of the way to capture point cloud data.
+Welcome to the Grasshopper_ArduinoCommunication wiki! This project allows you to communicate in real-time with Arduino through Grasshopper environment.
 
 ## Documentation Overview
 This Wiki is organized into the following sections:
